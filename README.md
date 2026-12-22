@@ -11,6 +11,7 @@
 </p>
 
 <p align="center">
+  <a href="https://jesusortiz76.github.io/"><img src="https://img.shields.io/badge/Portafolio-006B5C?style=flat-square" alt="Portafolio web" /></a>
   <a href="https://www.linkedin.com/in/jesús-enrique-vilchis-ortiz-50473931a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/JesusOrtiz76?tab=repositories"><img src="https://img.shields.io/badge/Repositorios-24292F?style=flat-square&logo=github&logoColor=white" alt="Repositorios de GitHub" /></a>
   <a href="mailto:vilchisortiz.jesus.02@gmail.com"><img src="https://img.shields.io/badge/Contacto-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Correo electrónico" /></a>
@@ -98,7 +99,7 @@ Me enfoco en construir soluciones mantenibles, comprender los procesos de negoci
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-0E7490?style=flat-square)
-![XML%2FXSD](https://img.shields.io/badge/XML%20%2F%20XSD-475569?style=flat-square)
+![XML / XSD](https://img.shields.io/badge/XML%20%2F%20XSD-475569?style=flat-square)
 ![JasperReports](https://img.shields.io/badge/JasperReports-475569?style=flat-square)
 
 **Automatización y herramientas**
@@ -119,6 +120,7 @@ Me enfoco en construir soluciones mantenibles, comprender los procesos de negoci
 
 ## Contacto
 
+- **Portafolio:** [jesusortiz76.github.io](https://jesusortiz76.github.io/)
 - **LinkedIn:** [Jesús Enrique Vilchis Ortiz](https://www.linkedin.com/in/jesús-enrique-vilchis-ortiz-50473931a)
 - **Correo:** [vilchisortiz.jesus.02@gmail.com](mailto:vilchisortiz.jesus.02@gmail.com)
 - **GitHub:** [@JesusOrtiz76](https://github.com/JesusOrtiz76)
